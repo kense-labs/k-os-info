@@ -21,8 +21,8 @@ fn platform_info(include_host: bool, out: Platform&) -> i64 {
 
 struct ReexecTable {
     names: u8[..64][32] = [""; 32],
-    ids: i64[32] = [0; 32],
-    count: i64 = 0,
+    ids:   i64[32]      = [0; 32],
+    count: i64          = 0,
 }
 
 fn reexec_name_valid(name: const u8[:]) -> bool {

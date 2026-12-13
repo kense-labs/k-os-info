@@ -64,8 +64,8 @@ fn main() {
     }
 
     // 136..167 (32): POSIX signal/errno/mode_safe
-    let modes: i32[8] = [384, 448, 416, 420, 436, 438, -1, 5000];
-    let sigs: const u8[:][] = ["SIGTERM", "BADSIG"];
+    let modes: i32[8]        = [384, 448, 416, 420, 436, 438, -1, 5000];
+    let sigs:  const u8[:][] = ["SIGTERM", "BADSIG"];
     for mi in 8 {
         for priv in 2 {
             for si in 2 {
